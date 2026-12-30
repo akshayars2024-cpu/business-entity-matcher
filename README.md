@@ -1,7 +1,6 @@
 ﻿# Business Entity Matcher
 
 Finds records of the same business across noisy data sources.
-Based on the Amazon ML Challenge 2026 problem (not a competition entry).
 
 ## Method
 1. Clean names and addresses, including transliteration
